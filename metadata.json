@@ -1,0 +1,7 @@
+{
+  "name": "R.I.S.E.",
+  "description": "Revolutionary Intelligent Student Ecosystem. The ultimate all-in-one student toolkit powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
